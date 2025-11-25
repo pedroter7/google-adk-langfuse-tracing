@@ -1,0 +1,5 @@
+google-adk==1.18.0
+fastapi==0.119.0
+openinference-instrumentation-google-adk==0.1.6
+langfuse==3.10.1
+psycopg2==2.9.11
